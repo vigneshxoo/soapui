@@ -3,6 +3,7 @@ import { Request, Response } from "express";
 import { CompanyProduct } from "../../models/companyOrder/companyProduct";
 import { Distributor } from "../../models/Distributor";
 import mongoose from "mongoose";
+
 export const createCompanyProduct = async (req: Request, res: Response) => {
     try {
         const {

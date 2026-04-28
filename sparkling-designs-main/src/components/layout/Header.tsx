@@ -197,6 +197,19 @@ export function Header({ count, navItems, searchValues }: HeaderProps) {
     </header>
   );
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
 // import { Bell, ChevronDown, Calendar, Sparkles } from "lucide-react";
 // import { useState, useEffect } from "react";
 // import { Link } from "react-router-dom";
